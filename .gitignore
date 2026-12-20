@@ -1,0 +1,13 @@
+# Local documents excluded from repository (code and poster only)
+AISoMe - RESEARCH PAPER.pdf
+AiSoMe research paper - Submission Summary.pdf
+AUTHOR-AGREEMENT (NTP) - COPYRIGHT FORM.pdf
+
+# Jupyter / Python / Model artifacts
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+muril_model/
+final_muril_model/
+*.csv
+*.xlsx
